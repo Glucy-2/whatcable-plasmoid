@@ -1,0 +1,4 @@
+*.plasmoid
+build/
+dist/
+.DS_Store

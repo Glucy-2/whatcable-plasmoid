@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="cliPath" type="String">
+      <label>Path or command name for whatcable-linux CLI</label>
+      <default>whatcable-linux</default>
+    </entry>
+    <entry name="watchUdevEvents" type="Bool">
+      <label>Automatically refresh when USB, Type-C, or USB-PD devices change</label>
+      <default>true</default>
+    </entry>
+    <entry name="eventDebounceMs" type="Int">
+      <label>Quiet window in milliseconds after the last USB/PD event before refreshing</label>
+      <default>400</default>
+    </entry>
+    <entry name="refreshIntervalSec" type="Int">
+      <label>Fallback polling interval in seconds while popup is open (0 to disable)</label>
+      <default>5</default>
+    </entry>
+    <entry name="backgroundRefreshSec" type="Int">
+      <label>Background polling interval in seconds while collapsed (0 to disable)</label>
+      <default>0</default>
+    </entry>
+    <entry name="showEmptyPorts" type="Bool">
+      <label>Show disconnected Type-C ports</label>
+      <default>false</default>
+    </entry>
+    <entry name="showHubs" type="Bool">
+      <label>Show USB hubs</label>
+      <default>false</default>
+    </entry>
+    <entry name="showHubTree" type="Bool">
+      <label>Indent USB devices under their parent hub in a tree view</label>
+      <default>false</default>
+    </entry>
+    <entry name="showTrayWattage" type="Bool">
+      <label>Show active charging wattage badge on tray/panel icon</label>
+      <default>true</default>
+    </entry>
+    <entry name="independentPopup" type="Bool">
+      <label>Use an independent resizable popup window when opened from the System Tray bar</label>
+      <default>true</default>
+    </entry>
+    <entry name="includeRawSysfs" type="Bool">
+      <label>Include raw sysfs attributes (--raw)</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

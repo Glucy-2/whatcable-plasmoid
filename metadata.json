@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "WhatCable Plasmoid Contributors"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Inspect USB data speeds, USB-C cable E-Marker capabilities, and USB-PD charging bottlenecks",
+        "EnabledByDefault": true,
+        "Icon": "drive-removable-media-usb",
+        "Id": "org.whatcable.plasmoid",
+        "License": "GPL-2.0-or-later",
+        "Name": "WhatCable",
+        "Version": "0.1.0",
+        "Website": "https://github.com/vzaliva/whatcable-linux-cli"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}
