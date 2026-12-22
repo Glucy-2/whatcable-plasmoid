@@ -18,6 +18,15 @@ All `sysfs` and `libudev` hardware I/O runs asynchronously out-of-process so `pl
 
 ## Install, Preview & Test
 
+### Arch Linux (AUR)
+
+```bash
+paru -S whatcable-plasmoid-git
+# or use yay:
+# yay -S whatcable-plasmoid-git
+```
+
+### Manual
 ```bash
 # Run qmllint + udev-watch unit tests + headless QML integration suite + package check
 ./scripts/test.sh
