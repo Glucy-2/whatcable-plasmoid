@@ -8,7 +8,7 @@
         ],
         "Category": "System Information",
         "Description": "Inspect USB data speeds, USB-C cable E-Marker capabilities, and USB-PD charging bottlenecks",
-        "EnabledByDefault": true,
+        "EnabledByDefault": false,
         "Icon": "drive-removable-media-usb",
         "Id": "org.whatcable.plasmoid",
         "License": "GPL-2.0-or-later",
